@@ -1,8 +1,9 @@
 // 僅供「加入主畫面」安裝需求使用：network-first + 同源快取備援，不快取跨網域請求。
-const CACHE_NAME = 'new-product-dev-system-shell-v8';
+const CACHE_NAME = 'new-product-dev-system-shell-v9';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './data.js',
   './manual.html',
   './manifest.json',
