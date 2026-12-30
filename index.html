@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>新品開發系統化工作坊</title>
+<script src="ai-backup.js"></script>
 <meta name="description" content="從五星評論、客戶回饋到新產品概念提案：評論優缺點、客戶痛點、產品五層次、七種創新方法、3C、曼陀羅、五星檢核表、創新類型與開發路線的系統化新品開發方法。">
 <meta name="theme-color" content="#1e2a3a">
 <link rel="manifest" href="manifest.json">
@@ -484,15 +485,15 @@ function saveSettings(){ lsSet(SET_KEY, JSON.stringify(settings)); updateSetSumm
 
 var AI_PROVIDERS = {
   claude:{label:'Claude（Anthropic）', defaultModel:'claude-sonnet-5-5'},
-  openai:{label:'OpenAI', defaultModel:'gpt-5-mini'},
-  gemini:{label:'Gemini（Google AI Studio）', defaultModel:'gemini-3.5-flash'},
-  openrouter:{label:'OpenRouter', defaultModel:'openai/gpt-4o-mini'}
+  openai:{label:'OpenAI', defaultModel:'gpt-6.1-terra'},
+  gemini:{label:'Gemini（Google AI Studio）', defaultModel:'gemini-3.6-flash'},
+  openrouter:{label:'OpenRouter', defaultModel:'openai/gpt-6-luna'}
 };
 var MODEL_OPTIONS = {
   claude:[{value:'claude-opus-5-5',label:'Claude Opus 5.5（最強）'},{value:'claude-sonnet-5-5',label:'Claude Sonnet 5.5（均衡，推薦）'},{value:'claude-haiku-5-5',label:'Claude Haiku 5.5（快速省錢）'}],
-  openai:[{value:'gpt-5',label:'GPT-5（最強）'},{value:'gpt-5-mini',label:'GPT-5 mini（均衡，推薦）'},{value:'gpt-4o-mini',label:'GPT-4o mini（快速省錢）'}],
-  gemini:[{value:'gemini-3.1-pro-preview',label:'Gemini 3.1 Pro 預覽版（最強）'},{value:'gemini-3.5-flash',label:'Gemini 3.5 Flash（均衡，推薦）'},{value:'gemini-3.5-flash-lite',label:'Gemini 3.5 Flash-Lite（快速省錢）'}],
-  openrouter:[{value:'openai/gpt-4o-mini',label:'OpenAI GPT-4o mini（推薦）'},{value:'anthropic/claude-sonnet-4.5',label:'Anthropic Claude Sonnet 4.5'},{value:'google/gemini-2.5-flash',label:'Google Gemini 2.5 Flash'}]
+  openai:[{value:'gpt-6.2-sol',label:'GPT-6.2 Sol（較強）'},{value:'gpt-6.1-terra',label:'GPT-6.1 Terra（均衡，推薦）'},{value:'gpt-6-luna',label:'GPT-6 Luna（快速省錢）'}],
+  gemini:[{value:'gemini-3.1-pro-preview',label:'Gemini 3.1 Pro 預覽版（最強）'},{value:'gemini-3.6-flash',label:'Gemini 3.6 Flash（均衡，推薦）'},{value:'gemini-3.5-flash-lite',label:'Gemini 3.5 Flash-Lite（快速省錢）'}],
+  openrouter:[{value:'openai/gpt-6-luna',label:'OpenAI GPT-6 Luna（推薦）'},{value:'anthropic/claude-sonnet-5.6',label:'Anthropic Claude Sonnet 5.6'},{value:'google/gemini-3.6-flash',label:'Google Gemini 3.6 Flash'}]
 };
 function renderModelOptions(provider, preset){
   var opts = MODEL_OPTIONS[provider] || [], sel = $('aiModel');
